@@ -1,7 +1,7 @@
 {
   "keyword": "mcp server for video editing",
   "title": "MCP server for video editing: which editors Claude can drive, with transport, edition and operations per server",
-  "lastChecked": "2026-11-30",
+  "lastChecked": "2026-12-07",
   "capabilityChecks": [
     {
       "key": "runsWithoutADesktopEditor",
@@ -100,7 +100,7 @@
         "lastPush": "2026-11-17T05:54:14Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -162,11 +162,11 @@
         "openSourceServerCode": true
       },
       "live": {
-        "stars": 4509,
-        "lastPush": "2026-11-30T00:42:16Z",
-        "latestRelease": "v5.7.6",
-        "latestReleaseDate": "2026-11-30",
-        "checkedAt": "2026-11-30"
+        "stars": 4641,
+        "lastPush": "2026-12-07T19:17:16Z",
+        "latestRelease": "v5.14.9",
+        "latestReleaseDate": "2026-12-07",
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -198,11 +198,11 @@
         "openSourceServerCode": true
       },
       "live": {
-        "stars": 177,
+        "stars": 184,
         "lastPush": "2026-03-28T04:30:13Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -234,11 +234,11 @@
         "openSourceServerCode": true
       },
       "live": {
-        "stars": 969,
+        "stars": 1014,
         "lastPush": "2026-11-28T00:13:59Z",
         "latestRelease": "v1.2.11",
         "latestReleaseDate": "2026-10-24",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -270,11 +270,11 @@
         "openSourceServerCode": true
       },
       "live": {
-        "stars": 964,
+        "stars": 990,
         "lastPush": "2026-04-01T03:23:05Z",
         "latestRelease": null,
         "latestReleaseDate": null,
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -306,11 +306,11 @@
         "openSourceServerCode": true
       },
       "live": {
-        "stars": 2409,
-        "lastPush": "2026-11-21T15:40:48Z",
+        "stars": 2417,
+        "lastPush": "2026-12-01T09:52:16Z",
         "latestRelease": "v1.5.0",
         "latestReleaseDate": "2025-09-23",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     },
     {
@@ -346,7 +346,7 @@
         "lastPush": "2026-05-08T15:55:54Z",
         "latestRelease": "v0.2.0",
         "latestReleaseDate": "2026-01-08",
-        "checkedAt": "2026-11-30"
+        "checkedAt": "2026-12-07"
       }
     }
   ]
