@@ -348,6 +348,44 @@
         "latestReleaseDate": "2026-01-08",
         "checkedAt": "2026-12-07"
       }
+    },
+    {
+      "n": 10,
+      "name": "ChatCut",
+      "tagline": "hosted Streamable HTTP MCP and optional local desktop bridge; edits multitrack projects by prompt",
+      "homepage": "https://chatcut.io",
+      "docs": "https://chatcut.io/docs/what-is-chatcut",
+      "pricing": "https://chatcut.io/pricing",
+      "claudeConnection": "Streamable HTTP with OAuth (or local stdio via ChatCut Desktop)",
+      "restApi": null,
+      "modelSupport": null,
+      "freeTier": "unverified",
+      "repo": "ChatCut-Inc/agent-plugin",
+      "note": "First-party hosted MCP server with an Apache-2.0 client plugin repository (ChatCut-Inc/agent-plugin). Requires a ChatCut account; cloud exports and optional AI media generation spend credits; local files need either an upload link or the optional desktop app.",
+      "quickstart": [
+        {
+          "label": "Add the hosted Streamable HTTP MCP server to Claude Code, then sign in with OAuth:",
+          "lang": "bash",
+          "code": "claude mcp add --transport http chatcut https://api.chatcut.io/api/external-mcp/mcp"
+        }
+      ],
+      "moneyPage": null,
+      "moneyPageLabel": null,
+      "capabilities": {
+        "runsWithoutADesktopEditor": true,
+        "timelineEdits": true,
+        "captionsOrSubtitles": true,
+        "renderOrExport": true,
+        "firstPartyServer": true,
+        "openSourceServerCode": false
+      },
+      "live": {
+        "stars": 1156,
+        "lastPush": "2026-12-08T14:29:16Z",
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": "2026-12-09"
+      }
     }
   ]
 }
