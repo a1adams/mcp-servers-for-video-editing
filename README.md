@@ -62,6 +62,7 @@ One row per tool, one column per thing people actually check before committing. 
 | **[After Effects MCP Server (Dakkshin)](#7-after-effects-mcp-server-dakkshin)** | Local stdio, bridge panel in After Effects | n/a | n/a | [Dakkshin/after-effects-mcp](https://github.com/Dakkshin/after-effects-mcp), 990 ★, pushed 2026-04-01 |
 | **[VectCutAPI](#8-vectcutapi)** | Local stdio | n/a | n/a | [sun-guannan/VectCutAPI](https://github.com/sun-guannan/VectCutAPI), 2,417 ★, v1.5.0 |
 | **[ffmpeg-mcp-lite](#9-ffmpeg-mcp-lite)** | Local stdio via uvx | n/a | n/a | [kevinwatt/ffmpeg-mcp-lite](https://github.com/kevinwatt/ffmpeg-mcp-lite), 29 ★, v0.2.0 |
+| **[ChatCut](#10-chatcut)** | Streamable HTTP with OAuth (or local stdio via ChatCut Desktop) | [check](https://chatcut.io/pricing) | [pricing](https://chatcut.io/pricing) | [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin), 1,156 ★, pushed 2026-12-08 |
 <!-- DATA-TABLE:END -->
 
 ## Capability scores
@@ -74,6 +75,7 @@ The score counts the documented capabilities a tool has, out of the checks liste
 | **[Wireflow](#1-wireflow)** | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | **5/6** |
 | **[Descript MCP](#2-descript-mcp)** | ✅ | ✅ | ✅ | ✅ | ✅ | n/a | **5/6** |
 | **[ffmpeg-mcp-lite](#9-ffmpeg-mcp-lite)** | ✅ | ✅ | ✅ | ✅ | ❌ | ✅ | **5/6** |
+| **[ChatCut](#10-chatcut)** | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ | **5/6** |
 | **[Adobe for creativity](#3-adobe-for-creativity)** | ✅ | ✅ | n/a | ✅ | ✅ | n/a | **4/6** |
 | **[DaVinci Resolve MCP (samuelgursky)](#4-davinci-resolve-mcp-samuelgursky)** | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | **4/6** |
 | **[DaVinci Resolve MCP Bridge (hiteshK03)](#5-davinci-resolve-mcp-bridge-hiteshk03)** | ❌ | ✅ | ✅ | ✅ | ❌ | ✅ | **4/6** |
@@ -258,6 +260,24 @@ python mcp_server.py
 Claude Code command copied from the README. Install FFmpeg first:
 ```bash
 claude mcp add ffmpeg uvx ffmpeg-mcp-lite
+```
+
+### 10. ChatCut
+
+*hosted Streamable HTTP MCP and optional local desktop bridge; edits multitrack projects by prompt*
+
+- **What it is:** ChatCut's official MCP server (`https://api.chatcut.io/api/external-mcp/mcp`) and Apache-2.0 agent plugin package (`ChatCut-Inc/agent-plugin`). Agents create and edit multitrack video projects, trim talking-head footage by transcript, remove filler words and silences, style captions, build motion graphics, and export finished video while leaving the project editable in ChatCut Web or Desktop.
+- **Limits:** Requires a ChatCut account and OAuth sign-in. The hosted MCP backend is proprietary (only the plugin and skills repo is open source). Working on local files requires either uploading media through a ChatCut upload link or installing the optional macOS/Windows desktop app; cloud exports and AI media generation can use credits.
+- **Note:** Submitted by the ChatCut team; documentation links verified 2026-12-09.
+- **Links:**
+  - [Homepage](https://chatcut.io)
+  - [Docs](https://chatcut.io/docs/what-is-chatcut)
+  - [Pricing](https://chatcut.io/pricing)
+  - [ChatCut-Inc/agent-plugin](https://github.com/ChatCut-Inc/agent-plugin)
+
+Add the hosted Streamable HTTP MCP server to Claude Code, then sign in with OAuth:
+```bash
+claude mcp add --transport http chatcut https://api.chatcut.io/api/external-mcp/mcp
 ```
 
 ## Decision this list supports
